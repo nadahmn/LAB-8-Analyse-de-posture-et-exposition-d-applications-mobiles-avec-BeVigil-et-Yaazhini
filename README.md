@@ -15,7 +15,6 @@ Créer un fichier commands.log pour sauvegarder toutes les commandes exécutées
 
 <img width="547" height="469" alt="image" src="https://github.com/user-attachments/assets/2790305d-7b68-4783-9af4-bb48c5b333af" />
 
-<img width="734" height="171" alt="image" src="https://github.com/user-attachments/assets/21ff7d84-19ab-45e0-8141-44453fbbb35e" />
 
 Task 2 — Préparer l'artefact autorisé (10 min)
 <img width="778" height="381" alt="image" src="https://github.com/user-attachments/assets/4861d40b-8b31-4d96-a824-fa9e0141fd18" />
